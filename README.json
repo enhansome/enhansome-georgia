@@ -706,7 +706,7 @@
                     "open_issues": 74,
                     "owner": "moment",
                     "repo": "moment",
-                    "stars": 47869,
+                    "stars": 47867,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:46:00.478Z"
@@ -803,7 +803,7 @@
                 "open_issues": 219,
                 "owner": "fzaninotto",
                 "repo": "Faker",
-                "stars": 26604,
+                "stars": 26602,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:46:00.478Z"
@@ -1130,7 +1130,7 @@
                 "id": 124192124,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T22:10:26Z",
+                "last_commit": "2026-11-28T10:07:05Z",
                 "open_issues": 0,
                 "owner": "anbani",
                 "repo": "anbani",
@@ -1260,7 +1260,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:04:07.928Z",
+    "last_updated": "2026-11-28T21:57:09.173Z",
     "original_repository_info": {
       "archived": false,
       "description": "🇬🇪 A curated list of awesome libraries and packages specific/related to Georgia (country).",
