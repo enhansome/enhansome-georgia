@@ -703,10 +703,10 @@
                     "language": "JavaScript",
                     "license": "MIT",
                     "last_commit": "2026-10-08T16:26:56Z",
-                    "open_issues": 74,
+                    "open_issues": 75,
                     "owner": "moment",
                     "repo": "moment",
-                    "stars": 47867,
+                    "stars": 47866,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T23:46:00.478Z"
@@ -803,7 +803,7 @@
                 "open_issues": 219,
                 "owner": "fzaninotto",
                 "repo": "Faker",
-                "stars": 26602,
+                "stars": 26604,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:46:00.478Z"
@@ -922,7 +922,7 @@
                 "id": 1457228737,
                 "language": "HTML",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-15T17:52:45Z",
+                "last_commit": "2026-11-29T20:56:07Z",
                 "open_issues": 0,
                 "owner": "Paxa",
                 "repo": "georgia-geo-data",
@@ -1260,7 +1260,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:57:09.173Z",
+    "last_updated": "2026-11-29T21:58:23.759Z",
     "original_repository_info": {
       "archived": false,
       "description": "🇬🇪 A curated list of awesome libraries and packages specific/related to Georgia (country).",
