@@ -723,11 +723,11 @@
                     "id": 12246785,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T00:00:12Z",
+                    "last_commit": "2026-12-01T00:00:57Z",
                     "open_issues": 184,
                     "owner": "wenzhixin",
                     "repo": "bootstrap-table",
-                    "stars": 11806,
+                    "stars": 11807,
                     "topics": [
                       "bootstrap",
                       "bootstrap-table",
@@ -954,7 +954,7 @@
                 "open_issues": 0,
                 "owner": "bumbeishvili",
                 "repo": "GeoWordsDatabase",
-                "stars": 74,
+                "stars": 75,
                 "topics": [
                   "csv",
                   "database",
@@ -1260,7 +1260,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:58:23.759Z",
+    "last_updated": "2026-12-01T05:18:24.705Z",
     "original_repository_info": {
       "archived": false,
       "description": "🇬🇪 A curated list of awesome libraries and packages specific/related to Georgia (country).",
